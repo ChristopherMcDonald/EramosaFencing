@@ -56,6 +56,7 @@
       headers: {'X-Requested-With': 'XMLHttpRequest'}
     })
     .then(response => {
+      console.log(response, 'response');
       if( response.ok ) {
         return response.text()
       } else {
@@ -63,8 +64,9 @@
       }
     })
     .then(data => {
+      console.log(data, 'data');
       thisForm.querySelector('.loading').classList.remove('d-block');
-      if (data.trim() == 'OK') {
+      if (JSON.parse(data).ok) {
         thisForm.querySelector('.sent-message').classList.add('d-block');
         thisForm.reset(); 
       } else {
@@ -72,6 +74,7 @@
       }
     })
     .catch((error) => {
+      console.log(error, 'error');
       displayError(thisForm, error);
     });
   }
