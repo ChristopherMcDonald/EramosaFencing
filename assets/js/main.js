@@ -245,6 +245,16 @@
     selector: '.portfolio-lightbox'
   });
 
+    /**
+   * Alert Box 
+   */
+alert("At Eramosa Fence, the health and wellbeing of our customers and employees is of aftmost importance. That is why we have changed some of operational procedures to meet current rules and regulations set out by the Government of Ontario. For example, we will be providing quotes strictly by virtual means to minimize the risk of possible transmission. We ask that the client provide us with a variety of videos and/or pictures of the space to give our team the most information to provide an accurate quote. Stay safe and we will get through this together. 
+
+Thanks, 
+The Eramosa Fence Team");
+  });
+
+  
   /**
    * Portfolio details slider
    */
