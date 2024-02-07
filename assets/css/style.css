@@ -1458,3 +1458,28 @@ section {
 .closebtn:hover {
   color: black;
 }
+
+/*--------------------------------------------------------------
+# Carousel
+--------------------------------------------------------------*/
+
+.carousel-caption div {
+  background-color: rgba(0, 0, 0, 0.45);
+  padding: 1%;
+}
+
+#carouselExampleCaptions {
+  padding: 0% 3%;
+}
+
+/* @media (min-width: 1024px) {
+  #carouselExampleCaptions p {
+    font-size: smaller;
+  }
+} */
+
+@media (max-width: 600px) {
+  #carouselExampleCaptions p, h4, span {
+    font-size: x-small;
+  }
+}
