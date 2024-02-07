@@ -1472,14 +1472,8 @@ section {
   padding: 0% 3%;
 }
 
-/* @media (min-width: 1024px) {
-  #carouselExampleCaptions p {
-    font-size: smaller;
-  }
-} */
-
 @media (max-width: 600px) {
-  #carouselExampleCaptions p, h4, span {
+  #carouselExampleCaptions p, #carouselExampleCaptions h4, #carouselExampleCaptions span {
     font-size: x-small;
   }
 }
